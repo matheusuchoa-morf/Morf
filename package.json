@@ -7,7 +7,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "remotion:studio": "remotion studio",
+    "remotion:render": "remotion render MorfIntro out/morf-intro.mp4"
   },
   "repository": {
     "type": "git",
@@ -20,11 +22,15 @@
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.5.0",
     "@react-three/postprocessing": "^3.0.4",
+    "@remotion/cli": "^4.0.481",
+    "@remotion/three": "^4.0.481",
     "next": "^16.2.0",
     "postprocessing": "^6.39.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "three": "^0.183.2"
+    "remotion": "^4.0.481",
+    "three": "^0.183.2",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.2.2",
